@@ -1,0 +1,9 @@
+# Build & test outputs
+build/
+*.dll
+*.exe
+*.pdb
+WrappedProgram*.cs
+.vs/
+bin/
+obj/
